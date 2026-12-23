@@ -151,6 +151,9 @@
     margin-top:11px;font-size:.92rem;color:var(--muted);line-height:1.55;max-width:44em;
   }
   .shot figcaption b{color:var(--body);font-weight:600}
+  .shots2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:0 0 34px}
+  .shots2 .shot{margin:0}
+  @media (max-width:760px){.shots2{grid-template-columns:1fr}}
 
   /* ---------- lists ---------- */
   ul.judgment{list-style:none;padding:0;margin:0;display:grid;gap:18px}
@@ -295,7 +298,7 @@
           </li>
         </ul>
 
-        <h3>Under the hood</h3>
+        <h3 id="venunder">Under the hood</h3>
         <ul class="stack">
           <li>Python 3.11 with an embedded runtime: the customer installs one setup.exe and needs nothing else on the machine, no Python, no Office, no internet.</li>
           <li>Local SQLite database, per-client column profiles, and password-protected backups that restore the whole account.</li>
@@ -315,10 +318,65 @@
     <div class="wrap">
       <div class="rule"></div>
       <div style="padding-top:40px">
+        <p class="eyebrow">Second project · Web application · Arabic storefront and admin desk</p>
+        <h2 id="venplus">VEN+ — an online store with an order desk behind it</h2>
+        <p class="sub">An Arabic web store that sells a shipping company's clearance stock to the people who sell on its behalf, with an admin desk behind a login that runs the orders.</p>
+
+        <p>Clearance stock comes out of the courier's own system and has to reach the resellers with a price, a size, a colour and a live count, then come back as an order the office can act on. VEN+ is that loop end to end: a public store in Arabic, right to left, and an admin behind it for the people filling the orders.</p>
+
+        <p>On the store side: categories, product pages with colour, size and remaining stock, an order form that knows Egypt's governorates and adds flat shipping, and a draft that saves itself so a phone order can be finished later.</p>
+
+        <p>On the admin side: products with their price, stock, category and whether they are visible to customers; an orders desk with the whole lifecycle from pending to delivered; an order view that states the amount to collect on delivery; and Excel in and out. The store is Arabic only, and the admin sits behind a login.</p>
+
+        <h3>Screens</h3>
+        <p class="hint">Tap any screen to open it full size.</p>
+
+        <figure class="shot">
+          <a href="assets/ven-storefront.jpg"><img src="assets/ven-storefront.jpg" width="1440" height="900" alt="VEN+ storefront: Arabic right-to-left shop header, a hero slide introducing the reseller programme, and the category row underneath." loading="lazy"></a>
+          <figcaption><b>The store as a customer sees it.</b> Nine products across two categories, priced in EGP, each with a live stock state. The header carries search, the two store sections and the order button.</figcaption>
+        </figure>
+
+        <div class="shots2">
+          <figure class="shot">
+            <a href="assets/ven-admin-products.png"><img src="assets/ven-admin-products.png" width="1280" height="629" alt="VEN+ admin products screen in Arabic: ten product cards with price, stock count, category and visibility state, each with edit and delete actions." loading="lazy"></a>
+            <figcaption><b>Product management.</b> Ten products with photo, price, stock count, category and whether each is visible to customers, with edit and delete on every row. Search, a category filter and three state filters sit above the grid.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/ven-admin-orders.png"><img src="assets/ven-admin-orders.png" width="1280" height="634" alt="VEN+ admin orders screen in Arabic: status filters above a table of orders with code, date, items, total and status. The customer name and phone columns are blanked out." loading="lazy"></a>
+            <figcaption><b>The orders desk.</b> Every order with its code, date, items, total, status and actions, with the status filters running from pending to delivered and Excel export and import in the toolbar. The customer name and phone columns are blanked here.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/ven-order-detail.png"><img src="assets/ven-order-detail.png" width="1028" height="1144" alt="VEN+ order detail in Arabic: the ordered item with size, colour and quantity, the order totals, the amount to collect on delivery, and a status panel with tracking number and courier." loading="lazy"></a>
+            <figcaption><b>One order, opened.</b> The item with its size, colour and quantity, the totals, and the amount to collect on delivery (279 EGP) above the status panel where the tracking number and courier are recorded. The customer details block is blanked here.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/ven-abandoned.png"><img src="assets/ven-abandoned.png" width="1280" height="627" alt="VEN+ abandoned carts screen in Arabic: four metric cards and three action buttons above a table of carts with products, estimated value, last activity, status and follow-up actions. The customer details column is blanked out." loading="lazy"></a>
+            <figcaption><b>Cart recovery.</b> The abandoned-cart view counts the carts still active, the carts already contacted, the carts that turned into orders, and the recovery rate as a percentage. In this frame: 9 active, 1 contacted, 1 converted, 9 percent. Each row keeps the product, the estimated value, the last activity, the status and the follow-up action; the customer details column is blanked here.</figcaption>
+          </figure>
+        </div>
+
+        <div class="note" style="margin-top:26px">
+          <b>The same money رصد reconciles.</b> The amount to collect on delivery is what the courier takes from the customer and what a merchant is owed when the settlement sheet arrives. One project collects it; the other checks the courier paid it.
+        </div>
+
+        <h3>Under the hood</h3>
+        <ul class="stack">
+          <li>React and TypeScript on a Supabase database, with product photos served through the app rather than straight from storage.</li>
+          <li>Order totals and shipping are worked out by the server, with a governorate table behind the flat shipping price.</li>
+          <li>Excel export and import for orders, and drafts saved in the browser so an order can be finished later.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="rule"></div>
+      <div style="padding-top:40px">
         <h2>How I work</h2>
         <p>I start from the files you actually have, not from a demo dataset. Before writing code I read a month of real exports and write down every case that doesn't fit, then build so that the program refuses to guess wherever a guess would cost money.</p>
         <p>What I can take on: a desktop tool that reads your Excel files and answers one question properly, an internal web app, or the unglamorous data work in between, cleaning, matching and reporting on files that were never designed to talk to each other.</p>
-        <p>That's one project shown in full rather than six shown as logos. If you want to see how I work before hiring me, ask for a walkthrough.</p>
+        <p>That's two projects shown properly rather than six shown as logos. If you want to see how I work before hiring me, ask for a walkthrough.</p>
       </div>
     </div>
   </section>
@@ -437,10 +495,65 @@
     <div class="wrap">
       <div class="rule"></div>
       <div style="padding-top:40px">
+        <p class="eyebrow">المشروع التاني · تطبيق ويب · متجر بالعربي ولوحة إدارة وراه</p>
+        <h2 id="venplus-ar">VEN+ — متجر أونلاين ولوحة أوردرات وراه</h2>
+        <p class="sub">متجر ويب بالعربي بيبيع بضاعة تصفيات من نظام شركة شحن للمسوقين اللي بيبيعوا بالنيابة عنها، وراه لوحة إدارة ورا تسجيل دخول بتظبط الأوردرات.</p>
+
+        <p>بضاعة التصفيات بتخرج من نظام شركة الشحن، ولازم توصل للمسوقين بسعر ومقاس ولون وكمية متبقية، وبعدها ترجع تاني في صورة أوردر المكتب يقدر يشتغل عليه. VEN+ هي الحلقة دي من أولها لآخرها: متجر ظاهر بالعربي ومن اليمين للشمال، ولوحة إدارة وراه للناس اللي بتجهّز الأوردرات.</p>
+
+        <p>من ناحية المتجر: أقسام، وصفحة منتج فيها اللون والمقاس والمخزون المتبقي، وفورم أوردر عارف محافظات مصر وبيحسب شحن ثابت، ومسودة بتتحفظ لوحدها عشان أوردر التليفون يتكمل بعدين.</p>
+
+        <p>ومن ناحية الإدارة: منتجات بسعر ومخزون وقسم وحالة ظهور للعملاء؛ وشاشة أوردرات فيها دورة الحالة كاملة من قيد الانتظار لحد تم التسليم؛ وتفاصيل أوردر بتقول المبلغ المطلوب تحصيله عند التسليم؛ وتصدير واستيراد Excel. المتجر بالعربي بس، واللوحة ورا تسجيل دخول.</p>
+
+        <h3>الشاشات</h3>
+        <p class="hint">دوس على أي شاشة تشوفها بحجمها الكامل.</p>
+
+        <figure class="shot">
+          <a href="assets/ven-storefront.jpg"><img src="assets/ven-storefront.jpg" width="1440" height="900" alt="واجهة متجر VEN+ بالعربي: هيدر المتجر من اليمين للشمال، وبانر بيعرّف ببرنامج المسوقين، وتحته صف الأقسام." loading="lazy"></a>
+          <figcaption><b>المتجر زي ما العميل بيشوفه.</b> ٩ منتجات في قسمين، بأسعار بالجنيه وحالة مخزون لكل منتج. وفوق في الهيدر البحث وأقسام المتجر وزرار الأوردر.</figcaption>
+        </figure>
+
+        <div class="shots2">
+          <figure class="shot">
+            <a href="assets/ven-admin-products.png"><img src="assets/ven-admin-products.png" width="1280" height="629" alt="شاشة إدارة المنتجات في VEN+: عشرة منتجات، كل واحد بسعر وعدد قطع وقسم وحالة ظهور، ومعاه تعديل وحذف." loading="lazy"></a>
+            <figcaption><b>إدارة المنتجات.</b> عشرة منتجات، كل واحد بصورة وسعر وعدد قطع وقسم وحالة ظهور للعملاء، ومعاه تعديل وحذف. فوق الشبكة بحث وفلتر أقسام وتلات فلاتر للحالة.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/ven-admin-orders.png"><img src="assets/ven-admin-orders.png" width="1280" height="634" alt="شاشة الأوردرات في VEN+: فلاتر حالة فوق جدول فيه كود الأوردر والتاريخ والمنتجات والإجمالي والحالة، وأعمدة اسم العميل والتليفون مغطّاة." loading="lazy"></a>
+            <figcaption><b>شاشة الأوردرات.</b> كل أوردر بكوده وتاريخه ومنتجاته وإجماليه وحالته والإجراءات، وفلاتر الحالة من قيد الانتظار لحد تم التسليم، وفي الشريط فوق تصدير واستيراد Excel. أعمدة اسم العميل والتليفون مغطّاة هنا.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/ven-order-detail.png"><img src="assets/ven-order-detail.png" width="1028" height="1144" alt="تفاصيل أوردر في VEN+: المنتج بمقاسه ولونه وكميته، والإجماليات، والمبلغ المطلوب تحصيله، ولوحة تحديث الحالة برقم بوليصة الشحن وشركة الشحن." loading="lazy"></a>
+            <figcaption><b>أوردر واحد مفتوح.</b> المنتج بمقاسه ولونه وكميته، والإجماليات، والمبلغ المطلوب تحصيله ٢٧٩ ج.م، وفوقه لوحة تحديث الحالة اللي فيها رقم بوليصة الشحن وشركة الشحن. بيانات العميل مغطّاة هنا.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/ven-abandoned.png"><img src="assets/ven-abandoned.png" width="1280" height="627" alt="شاشة السلات المتروكة في VEN+: أربع كروت أرقام وتلات أزرار فوق جدول فيه المنتجات والقيمة التقديرية وتاريخ آخر نشاط والحالة وإجراءات المتابعة، وعمود بيانات العميل مغطّى." loading="lazy"></a>
+            <figcaption><b>استرجاع السلات المتروكة.</b> الشاشة بتعد السلات النشطة، والسلات اللي تم التواصل معاها، والسلات اللي اتحولت لأوردرات، ونسبة الاسترجاع بالنسبة المئوية. في الشاشة دي: ٩ نشطة، ١ تم التواصل، ١ اتحولت، ٩٪. وكل صف فيه المنتج والقيمة التقديرية وتاريخ آخر نشاط والحالة وإجراء المتابعة، وعمود بيانات العميل مغطّى هنا.</figcaption>
+          </figure>
+        </div>
+
+        <div class="note" style="margin-top:26px">
+          <b>نفس الفلوس اللي رصد بيطابقها.</b> المبلغ المطلوب تحصيله عند التسليم هو اللي شركة الشحن بتاخده من العميل والتاجر بيستحقه لما كشف التسوية يوصل. مشروع بيحصّلها، والتاني بيتأكد إن شركة الشحن دفعتها.
+        </div>
+
+        <h3 id="venunder-ar">تحت الغطا</h3>
+        <ul class="stack">
+          <li>React وTypeScript على قاعدة بيانات Supabase، وصور المنتجات بتتقدم من التطبيق نفسه مش من التخزين مباشرة.</li>
+          <li>الإجمالي والشحن بيتحسبوا على السيرفر، ورا سعر الشحن الثابت جدول محافظات.</li>
+          <li>تصدير واستيراد Excel للأوردرات، ومسودات محفوظة في المتصفح عشان الأوردر يتكمل بعدين.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="rule"></div>
+      <div style="padding-top:40px">
         <h2>طريقة شغلي</h2>
         <p>ببدأ من الملفات اللي عندك فعلًا، مش من بيانات تجريبية. قبل ما أكتب كود، بقرأ شهر كامل من الملفات الحقيقية وبكتب كل حالة مش متوافقة، وبعدها أبني البرنامج بحيث يرفض يخمّن في أي مكان التخمين فيه بيكلّف فلوس.</p>
         <p>اللي أقدر آخده: أداة ويندوز بتقرأ ملفات Excel وتجاوب على سؤال واحد صح، أو تطبيق ويب داخلي، أو شغل البيانات اللي في النص، تنظيف ومطابقة وتقارير لملفات ما اتعملتش أصلًا عشان تتكلم مع بعض.</p>
-        <p>مشروع واحد معروض كامل، مش ستة معروضين كشعارات. ولو عايز تشوف طريقة شغلي قبل ما تشغّلني، اطلب مني جولة في الكود.</p>
+        <p>مشروعين معروضين كاملين، مش ستة معروضين كشعارات. ولو عايز تشوف طريقة شغلي قبل ما تشغّلني، اطلب مني جولة في الكود.</p>
       </div>
     </div>
   </section>
