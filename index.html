@@ -179,16 +179,21 @@
   /* ---------- contact ---------- */
   .contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:6px 0 0}
   @media (max-width:640px){.contact{grid-template-columns:1fr}}
-  .ph{
-    border:1px dashed #c3b9a6;border-radius:10px;background:#fffdf8;
-    padding:14px 16px;
+  .ccard{
+    border:1px solid var(--line);border-radius:10px;background:var(--card);
+    padding:15px 17px;
   }
-  .ph .k{
+  .ccard .k{
     display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
-    color:var(--muted);margin-bottom:5px;
+    color:var(--muted);margin-bottom:6px;
   }
-  html[lang="ar"] .ph .k{letter-spacing:0;text-transform:none;font-size:.82rem}
-  .ph .v{display:block;color:var(--ink);font-weight:600;font-size:1rem}
+  html[lang="ar"] .ccard .k{letter-spacing:0;text-transform:none;font-size:.82rem}
+  .ccard .v{
+    display:inline-block;color:var(--ink);font-weight:600;font-size:1.05rem;
+    text-decoration:none;border-bottom:1px solid rgba(168,80,12,.35);
+    unicode-bidi:isolate;
+  }
+  .ccard .v:hover{color:var(--accent);border-bottom-color:var(--accent);text-decoration:none}
 
   /* ---------- footer ---------- */
   footer{
@@ -324,10 +329,9 @@
       <div style="padding-top:40px">
         <h2>Get in touch</h2>
         <p class="sub">Tell me what the files look like and what question you need answered. I'll reply with a scope, a price and a delivery date.</p>
-        <!-- PLACEHOLDER: replace the two .v values below with Ziad's real email and WhatsApp number -->
         <div class="contact">
-          <div class="ph"><span class="k">Email</span><span class="v">[ email — to be added ]</span></div>
-          <div class="ph"><span class="k">WhatsApp</span><span class="v">[ WhatsApp — to be added ]</span></div>
+          <div class="ccard"><span class="k">Email</span><a class="v" dir="ltr" href="mailto:drziadmoha123@gmail.com">drziadmoha123@gmail.com</a></div>
+          <div class="ccard"><span class="k">WhatsApp</span><a class="v" dir="ltr" href="https://wa.me/201200551015">+20 120 055 1015</a></div>
         </div>
       </div>
     </div>
@@ -448,8 +452,8 @@
         <h2>تواصل معايا</h2>
         <p class="sub">قولّي ملفاتك شكلها إيه وإيه السؤال اللي محتاج جوابه، وهرد عليك بنطاق وسعر وميعاد تسليم.</p>
         <div class="contact">
-          <div class="ph"><span class="k">الإيميل</span><span class="v">[ الإيميل — يُضاف هنا ]</span></div>
-          <div class="ph"><span class="k">واتساب</span><span class="v">[ واتساب — يُضاف هنا ]</span></div>
+          <div class="ccard"><span class="k">الإيميل</span><a class="v" dir="ltr" href="mailto:drziadmoha123@gmail.com">drziadmoha123@gmail.com</a></div>
+          <div class="ccard"><span class="k">واتساب</span><a class="v" dir="ltr" href="https://wa.me/201200551015">+20 120 055 1015</a></div>
         </div>
       </div>
     </div>
