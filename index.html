@@ -139,6 +139,7 @@
   @media (max-width:720px){.figs{grid-template-columns:repeat(2,1fr)}}
 
   /* ---------- screenshots ---------- */
+  .hint{font-size:.9rem;color:var(--muted);margin:-8px 0 22px}
   .shot{margin:0 0 34px}
   .shot a{
     display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;
@@ -205,7 +206,7 @@
 
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="en-only">Ziad Mohammed</span><span class="ar-only">زياد محمد</span><span class="dot">.</span></a>
+    <a class="brand" href="#top"><span class="en-only">Ziad Mohammed</span><span class="ar-only">زياد محمد</span><span class="dot en-only">.</span></a>
     <div class="switch" role="group" aria-label="Language / اللغة">
       <button type="button" data-set="en" aria-pressed="true">English</button>
       <button type="button" data-set="ar" aria-pressed="false">العربية</button>
@@ -246,6 +247,7 @@
         </ul>
 
         <h3>Screens</h3>
+        <p class="hint">Tap any screen to open it full size.</p>
 
         <figure class="shot">
           <a href="assets/rasd-figures.png"><img src="assets/rasd-figures.png" width="1600" height="1013" alt="Rasd account screen after one import: four figures filled in, a client table, and a red note marking an order waiting 41 days." loading="lazy"></a>
@@ -368,6 +370,7 @@
         </ul>
 
         <h3>من شاشات البرنامج</h3>
+        <p class="hint">اضغط على أي شاشة تفتحها بالحجم الكامل.</p>
 
         <figure class="shot">
           <a href="assets/rasd-figures.png"><img src="assets/rasd-figures.png" width="1600" height="1013" alt="شاشة حساب في برنامج رصد بعد استيراد واحد: الأربعة أرقام اتعبّت، وجدول العملاء، وتنبيه أحمر بأقدم أوردر مستني 41 يوم." loading="lazy"></a>
@@ -478,9 +481,12 @@
   for (var i = 0; i < buttons.length; i++) {
     buttons[i].addEventListener('click', function () { apply(this.getAttribute('data-set'), true); });
   }
-  var saved = null;
-  try { saved = localStorage.getItem('lang'); } catch (e) {}
-  if (saved === 'ar' || saved === 'en') { apply(saved, false); }
+  var wanted = null;
+  try { wanted = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+  if (wanted !== 'ar' && wanted !== 'en') {
+    try { wanted = localStorage.getItem('lang'); } catch (e) {}
+  }
+  if (wanted === 'ar' || wanted === 'en') { apply(wanted, false); }
 })();
 </script>
 </body>
