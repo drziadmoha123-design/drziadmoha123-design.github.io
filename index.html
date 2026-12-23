@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziad Mohammed — software developer</title>
+<meta name="description" content="I build desktop and web software for small businesses: tools that take the Excel files a business already runs on and turn them into numbers it can act on. Flagship project: رصد (Rasd), a Windows app that reconciles cash-on-delivery courier settlements for Egyptian merchants.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ziad Mohammed — software developer">
+<meta property="og:description" content="Desktop and web tools that turn a business's own Excel files into numbers it can act on. Flagship: رصد (Rasd), courier settlement reconciliation for cash-on-delivery merchants.">
+<meta property="og:image" content="assets/rasd-figures.png">
+<meta name="theme-color" content="#101d28">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101d28'/%3E%3Ctext x='32' y='44' font-family='Tahoma,Arial' font-size='34' font-weight='700' fill='%23f7f5f0' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#101d28;
+    --body:#26333d;
+    --muted:#5f6d79;
+    --line:#ddd8cd;
+    --paper:#f8f6f1;
+    --card:#ffffff;
+    --accent:#a8500c;
+    --accent-soft:#f0e3d2;
+    --max:940px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--body);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    text-rendering:optimizeLegibility;
+  }
+  html[lang="ar"] body{
+    font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,"Geeza Pro",Arial,sans-serif;
+    line-height:1.95;
+    font-size:17.5px;
+  }
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* ---------- language blocks ---------- */
+  body[data-lang="en"] .block-ar,
+  body[data-lang="en"] .ar-only{display:none}
+  body[data-lang="ar"] .block-en,
+  body[data-lang="ar"] .en-only{display:none}
+  .block-ar{direction:rtl;text-align:right}
+
+  /* ---------- header ---------- */
+  header.site{
+    border-bottom:1px solid var(--line);
+    background:var(--paper);
+  }
+  header.site .wrap{
+    display:flex;align-items:center;gap:16px;
+    min-height:64px;flex-wrap:wrap;
+  }
+  .brand{
+    font-weight:700;color:var(--ink);font-size:1rem;letter-spacing:.01em;
+    text-decoration:none;
+  }
+  .brand:hover{text-decoration:none}
+  .brand .dot{color:var(--accent)}
+  .switch{
+    margin-inline-start:auto;
+    display:inline-flex;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:#fff;
+    padding:3px;
+    gap:2px;
+  }
+  .switch button{
+    appearance:none;border:0;background:transparent;
+    font:inherit;font-size:.85rem;line-height:1;
+    padding:8px 14px;border-radius:999px;cursor:pointer;color:var(--muted);
+  }
+  .switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
+  .switch button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* ---------- hero ---------- */
+  .hero{padding:64px 0 8px}
+  .eyebrow{
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin:0 0 18px;
+  }
+  html[lang="ar"] .eyebrow{letter-spacing:0;font-size:.85rem}
+  h1{
+    font-size:clamp(2rem,5.2vw,2.9rem);
+    line-height:1.12;margin:0 0 22px;color:var(--ink);letter-spacing:-.015em;
+  }
+  html[lang="ar"] h1{letter-spacing:0;line-height:1.25}
+  .lede{
+    font-size:clamp(1.12rem,2.4vw,1.35rem);
+    line-height:1.55;margin:0 0 20px;color:var(--ink);max-width:34em;
+  }
+  html[lang="ar"] .lede{line-height:1.75}
+  .avail{
+    font-size:.95rem;color:var(--muted);margin:0;
+  }
+  .avail strong{color:var(--body);font-weight:600}
+
+  /* ---------- sections ---------- */
+  section{padding:52px 0 0}
+  .rule{border-top:1px solid var(--line);margin-top:56px}
+  h2{
+    font-size:clamp(1.35rem,3vw,1.75rem);
+    line-height:1.3;margin:0 0 6px;color:var(--ink);letter-spacing:-.01em;
+  }
+  html[lang="ar"] h2{letter-spacing:0}
+  .sub{color:var(--muted);font-size:.95rem;margin:0 0 26px}
+  h3{
+    font-size:1.02rem;letter-spacing:.02em;text-transform:uppercase;
+    color:var(--ink);margin:44px 0 14px;font-weight:700;
+  }
+  html[lang="ar"] h3{letter-spacing:0;text-transform:none;font-size:1.1rem}
+  p{margin:0 0 16px;max-width:38em}
+  .block-ar p{max-width:40em}
+
+  /* ---------- figures ---------- */
+  .figs{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:10px;
+    margin:8px 0 4px;padding:0;list-style:none;
+  }
+  .figs li{
+    background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:14px 14px 13px;
+  }
+  .figs .n{
+    display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:6px;
+  }
+  html[lang="ar"] .figs .n{letter-spacing:0;text-transform:none;font-size:.82rem}
+  .figs .v{display:block;color:var(--ink);font-weight:600;font-size:.98rem;line-height:1.35}
+  @media (max-width:720px){.figs{grid-template-columns:repeat(2,1fr)}}
+
+  /* ---------- screenshots ---------- */
+  .shot{margin:0 0 34px}
+  .shot a{
+    display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+    background:#fff;box-shadow:0 1px 2px rgba(16,29,40,.05),0 8px 24px rgba(16,29,40,.06);
+  }
+  .shot img{display:block;width:100%;height:auto}
+  .shot figcaption{
+    margin-top:11px;font-size:.92rem;color:var(--muted);line-height:1.55;max-width:44em;
+  }
+  .shot figcaption b{color:var(--body);font-weight:600}
+
+  /* ---------- lists ---------- */
+  ul.judgment{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+  ul.judgment li{
+    border-inline-start:3px solid var(--accent-soft);
+    padding-inline-start:16px;
+  }
+  ul.judgment .t{display:block;color:var(--ink);font-weight:650;margin-bottom:3px}
+  ul.judgment .d{display:block;color:var(--body);font-size:.97rem}
+
+  ul.stack{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+  ul.stack li{
+    padding-inline-start:18px;position:relative;font-size:.97rem;
+  }
+  ul.stack li::before{
+    content:"";position:absolute;inset-inline-start:0;top:.62em;
+    width:6px;height:6px;border-radius:50%;background:var(--accent);
+  }
+
+  .note{
+    background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:14px 16px;font-size:.92rem;color:var(--muted);max-width:44em;
+  }
+  .note b{color:var(--body)}
+
+  /* ---------- contact ---------- */
+  .contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:6px 0 0}
+  @media (max-width:640px){.contact{grid-template-columns:1fr}}
+  .ph{
+    border:1px dashed #c3b9a6;border-radius:10px;background:#fffdf8;
+    padding:14px 16px;
+  }
+  .ph .k{
+    display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:5px;
+  }
+  html[lang="ar"] .ph .k{letter-spacing:0;text-transform:none;font-size:.82rem}
+  .ph .v{display:block;color:var(--ink);font-weight:600;font-size:1rem}
+
+  /* ---------- footer ---------- */
+  footer{
+    margin-top:72px;border-top:1px solid var(--line);
+    padding:26px 0 48px;font-size:.86rem;color:var(--muted);
+  }
+  footer p{margin:0}
+  @media (max-width:600px){
+    .hero{padding-top:44px}
+    section{padding-top:42px}
+    body{font-size:16.5px}
+  }
+</style>
+</head>
+<body data-lang="en">
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="en-only">Ziad Mohammed</span><span class="ar-only">زياد محمد</span><span class="dot">.</span></a>
+    <div class="switch" role="group" aria-label="Language / اللغة">
+      <button type="button" data-set="en" aria-pressed="true">English</button>
+      <button type="button" data-set="ar" aria-pressed="false">العربية</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== ENGLISH ===================== -->
+<div class="block-en" id="top">
+
+  <div class="wrap hero">
+    <p class="eyebrow">Software developer · Cairo, Egypt</p>
+    <h1>Ziad Mohammed</h1>
+    <p class="lede">I build desktop and web software for small businesses: tools that take the Excel files a business already runs on and turn them into numbers it can act on.</p>
+    <p class="avail"><strong>Available for freelance work.</strong> Fixed scope, fixed price, delivered in days.</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="rule"></div>
+      <div style="padding-top:40px">
+        <p class="eyebrow">Flagship project · Windows desktop · Arabic interface · runs offline</p>
+        <h2>رصد (Rasd) — courier settlement reconciliation for cash-on-delivery merchants</h2>
+        <p class="sub">A Windows application for Egyptian merchants who sell cash on delivery and get paid through a courier company.</p>
+
+        <p>A merchant selling cash on delivery gets two files at the end of the month: his shop's order export, and the courier company's settlement sheet. Between them, they still don't answer the question he actually has, which is how much the courier owes him and what went missing on the way.</p>
+
+        <p>رصد reads both files and works out four numbers: the value of the goods shipped, what the settlements actually paid, what came back as returns, and what is still owed. Then it lists the two things a merchant loses money on without noticing: orders the courier collected but never put into a settlement, and returns that were never counted against him.</p>
+
+        <p>It is one Windows program that runs on the merchant's own machine, in Arabic, on a local database. Nothing is uploaded anywhere. His customers' names, phone numbers and addresses never leave the shop.</p>
+
+        <h3>The four numbers</h3>
+        <ul class="figs">
+          <li><span class="n">Goods value</span><span class="v">What was shipped in the period</span></li>
+          <li><span class="n">Paid</span><span class="v">What the settlement sheets cover</span></li>
+          <li><span class="n">Returns</span><span class="v">What came back, priced</span></li>
+          <li><span class="n">Still owed</span><span class="v">The difference, per merchant</span></li>
+        </ul>
+
+        <h3>Screens</h3>
+
+        <figure class="shot">
+          <a href="assets/rasd-figures.png"><img src="assets/rasd-figures.png" width="1600" height="1013" alt="Rasd account screen after one import: four figures filled in, a client table, and a red note marking an order waiting 41 days." loading="lazy"></a>
+          <figcaption><b>A new account, one press of «استيراد».</b> The three November files are read (settlement 8 pages, pickup 6, returns 2) and the four figures fill in. The row underneath flags the oldest order still waiting for settlement: 41 days.</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <a href="assets/rasd-mapping.png"><img src="assets/rasd-mapping.png" width="1600" height="1013" alt="Rasd column-mapping screen: the file's own header row above a table pairing each program field with a column from the file." loading="lazy"></a>
+          <figcaption><b>Before anything is imported.</b> The program shows the file's own header row and asks which column carries each field. The mapping is saved per client, so next month's file maps itself even if the columns have moved.</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <a href="assets/rasd-refused.png"><img src="assets/rasd-refused.png" width="1600" height="1013" alt="Rasd screen with dashes instead of money figures and a red banner explaining that the period has no files." loading="lazy"></a>
+          <figcaption><b>Same account, no settlement file in the period.</b> The two money figures show a dash instead of a zero, and the red banner says the period has no file at all. A zero here would read as "the courier owes nothing", which is the one wrong answer that costs the merchant money.</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <a href="assets/rasd-unknown-status.png"><img src="assets/rasd-unknown-status.png" width="1600" height="1013" alt="Rasd screen with a red banner about an unknown courier status word and a button linking to the status-mapping screen." loading="lazy"></a>
+          <figcaption><b>A courier status word the program doesn't know</b> («قيد المراجعة», under review). The 250 EGP return is held out of the total instead of being counted as zero, and the screen asks him to link the word once. After that the word is known for every file that follows.</figcaption>
+        </figure>
+
+        <h3>Judgment calls that matter more than the feature list</h3>
+        <ul class="judgment">
+          <li>
+            <span class="t">It refuses to produce a figure it can't stand behind.</span>
+            <span class="d">If the order-number column is missing, the figures show a dash and the screen says why, rather than guessing a match and printing a confident wrong number.</span>
+          </li>
+          <li>
+            <span class="t">It never turns an unknown status into zero.</span>
+            <span class="d">A status word it doesn't recognise is held out of the totals and mapped once by the merchant, instead of being silently dropped or counted as paid.</span>
+          </li>
+          <li>
+            <span class="t">The licence survives a reformat.</span>
+            <span class="d">The device code is built from firmware and hardware identifiers (the machine's SMBIOS UUID, its processor, the system drive's serial), not from paths or file names, and the activation code is verified offline against a public key. A customer who reinstalls Windows is not locked out, and a copied program folder does not work on a second machine.</span>
+          </li>
+          <li>
+            <span class="t">Every number traces back to a file and a line.</span>
+            <span class="d">Each row keeps the source file and row number it came from, manual edits stay visible, and the change log is a verifiable chain.</span>
+          </li>
+        </ul>
+
+        <h3>Under the hood</h3>
+        <ul class="stack">
+          <li>Python 3.11 with an embedded runtime: the customer installs one setup.exe and needs nothing else on the machine, no Python, no Office, no internet.</li>
+          <li>Local SQLite database, per-client column profiles, and password-protected backups that restore the whole account.</li>
+          <li>Excel and CSV in; Excel and PDF reports out.</li>
+          <li>Windows installer built on GitHub Actions. Five CI workflows, including a licence proof that installs the built setup.exe on two separate Windows machines to test the trial, the activation code, the machine binding, and the usual ways people try to get round it.</li>
+          <li>A pytest suite and a conformance suite, plus UI smoke and upgrade proofs, all run in CI.</li>
+        </ul>
+
+        <div class="note" style="margin-top:26px">
+          <b>The source stays private.</b> رصد is commercial software and I don't publish its code. I'm happy to walk you through the architecture, the tests and the release process on a call.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="rule"></div>
+      <div style="padding-top:40px">
+        <h2>How I work</h2>
+        <p>I start from the files you actually have, not from a demo dataset. Before writing code I read a month of real exports and write down every case that doesn't fit, then build so that the program refuses to guess wherever a guess would cost money.</p>
+        <p>What I can take on: a desktop tool that reads your Excel files and answers one question properly, an internal web app, or the unglamorous data work in between, cleaning, matching and reporting on files that were never designed to talk to each other.</p>
+        <p>That's one project shown in full rather than six shown as logos. If you want to see how I work before hiring me, ask for a walkthrough.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="rule"></div>
+      <div style="padding-top:40px">
+        <h2>Get in touch</h2>
+        <p class="sub">Tell me what the files look like and what question you need answered. I'll reply with a scope, a price and a delivery date.</p>
+        <!-- PLACEHOLDER: replace the two .v values below with Ziad's real email and WhatsApp number -->
+        <div class="contact">
+          <div class="ph"><span class="k">Email</span><span class="v">[ email — to be added ]</span></div>
+          <div class="ph"><span class="k">WhatsApp</span><span class="v">[ WhatsApp — to be added ]</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap"><p>Ziad Mohammed · Cairo, Egypt · <span id="year-en">2026</span></p></div>
+  </footer>
+</div>
+
+<!-- ===================== ARABIC ===================== -->
+<div class="block-ar" id="top-ar" dir="rtl">
+
+  <div class="wrap hero">
+    <p class="eyebrow">مطوّر برمجيات · القاهرة، مصر</p>
+    <h1>زياد محمد</h1>
+    <p class="lede">أبني برامج ويندوز وويب للشركات الصغيرة: أدوات تأخذ ملفات Excel التي يعمل بها النشاط فعلًا، وتحوّلها إلى أرقام يمكن الاعتماد عليها في القرار.</p>
+    <p class="avail"><strong>متاح للعمل الحر.</strong> نطاق محدد، سعر ثابت، وتسليم في أيام.</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="rule"></div>
+      <div style="padding-top:40px">
+        <p class="eyebrow">المشروع الرئيسي · برنامج ويندوز · واجهة عربية · يعمل بدون إنترنت</p>
+        <h2>رصد — مطابقة حسابات شركة الشحن لتجار الدفع عند الاستلام</h2>
+        <p class="sub">برنامج ويندوز للتجار في مصر اللي بيبيعوا بالدفع عند الاستلام وبيتحصّلوا فلوسهم عن طريق شركة شحن.</p>
+
+        <p>التاجر اللي بيبيع دفع عند الاستلام بيوصله آخر الشهر ملفين: ملف أوردرات المتجر، وملف تسوية من شركة الشحن. وبين الاتنين، لسه مفيش جواب على السؤال الحقيقي: الشركة مديونة بكام، وإيه اللي ضاع في الطريق.</p>
+
+        <p>رصد بيقرأ الملفين ويطلع أربعة أرقام: قيمة البضاعة اللي اتشحنت، واللي التسويات دفعته فعلًا، والمرتجعات، والمتبقي. وبعدها بيوريك الحاجتين اللي التاجر بيخسر فيهم من غير ما ياخد باله: أوردرات الشركة حصّلتها ومحطّتهاش في التسوية، ومرتجعات اتحسبت غلط أو ما اتحسبتش أصلًا.</p>
+
+        <p>البرنامج واحد، شغّال على جهاز التاجر نفسه، بالعربي، على قاعدة بيانات محلية. مفيش أي حاجة بتترفع على النت، وأسماء عملائه وأرقام تليفوناتهم وعناوينهم ما بتسيبش المحل.</p>
+
+        <h3>الأرقام الأربعة</h3>
+        <ul class="figs">
+          <li><span class="n">قيمة البضاعة</span><span class="v">اللي اتشحنت في الفترة</span></li>
+          <li><span class="n">المدفوع</span><span class="v">اللي ملفات التسوية بتغطيه</span></li>
+          <li><span class="n">المرتجعات</span><span class="v">اللي رجع، بسعره</span></li>
+          <li><span class="n">المتبقي</span><span class="v">الفرق، لكل عميل</span></li>
+        </ul>
+
+        <h3>من شاشات البرنامج</h3>
+
+        <figure class="shot">
+          <a href="assets/rasd-figures.png"><img src="assets/rasd-figures.png" width="1600" height="1013" alt="شاشة حساب في برنامج رصد بعد استيراد واحد: الأربعة أرقام اتعبّت، وجدول العملاء، وتنبيه أحمر بأقدم أوردر مستني 41 يوم." loading="lazy"></a>
+          <figcaption><b>حساب جديد، وبضغطة واحدة على «استيراد».</b> البرنامج قرأ ملفات نوفمبر الثلاثة (تسوية 8 صفحات، استلام 6، مرتجعات 2) والأربعة أرقام اتعبّت. والسطر اللي تحت بيعلّم على أقدم أوردر لسه مستني تسوية: 41 يوم.</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <a href="assets/rasd-mapping.png"><img src="assets/rasd-mapping.png" width="1600" height="1013" alt="شاشة مطابقة الأعمدة في رصد: صف عناوين الملف نفسه فوق جدول بيربط كل خانة في البرنامج بعمود من الملف." loading="lazy"></a>
+          <figcaption><b>قبل ما يتستورد أي حاجة.</b> البرنامج بيعرض صف العناوين من الملف نفسه ويسأل: كل خانة في البرنامج بيقابلها أنهي عمود؟ المطابقة بتتحفظ لكل عميل، فملف الشهر الجاي بيتظبط لوحده حتى لو ترتيب الأعمدة اتغيّر أو مواضعها اتنقلت.</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <a href="assets/rasd-refused.png"><img src="assets/rasd-refused.png" width="1600" height="1013" alt="شاشة رصد وفيها شرطات بدل الأرقام المالية، وشريط أحمر بيقول إن مفيش ملف في الفترة." loading="lazy"></a>
+          <figcaption><b>نفس الحساب، ومفيش ملف تسوية في الفترة.</b> الرقمين الماليين بيظهروا شرطة بدل الصفر، والشريط الأحمر بيقول إن الفترة مفيهاش ملف أصلًا. الصفر هنا معناه «الشحن مش مديون»، وده أسوأ جواب ممكن يوصله التاجر.</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <a href="assets/rasd-unknown-status.png"><img src="assets/rasd-unknown-status.png" width="1600" height="1013" alt="شاشة رصد وفيها تنبيه أحمر عن كلمة حالة غير معروفة وزر بيربط على شاشة حالات الأوردر." loading="lazy"></a>
+          <figcaption><b>كلمة حالة من شركة الشحن البرنامج مش عارفها</b> («قيد المراجعة»). المرتجع اللي قيمته 250 ج.م. اتحجز بره الإجمالي بدل ما يتحسب صفر، والشاشة بتطلب ربط الكلمة مرة واحدة. بعد كده الكلمة بقت معروفة في كل ملف جاي.</figcaption>
+        </figure>
+
+        <h3>قرارات في التصميم أهم من قائمة المميزات</h3>
+        <ul class="judgment">
+          <li>
+            <span class="t">البرنامج بيرفض يطلع رقم مش واثق فيه.</span>
+            <span class="d">لو عمود رقم الأوردر ناقص، الأرقام بتظهر شرطة والشاشة بتقول السبب، بدل ما يخمّن المطابقة ويطلع رقم غلط واثق من نفسه.</span>
+          </li>
+          <li>
+            <span class="t">كلمة حالة مجهولة ما بتتحولش لصفر.</span>
+            <span class="d">أي كلمة حالة مش معروفة بتتحجز بره الإجماليات، والتاجر بيربطها مرة واحدة، بدل ما السطر يتشال في السكوت أو يتحسب مدفوع.</span>
+          </li>
+          <li>
+            <span class="t">الترخيص بيفضل شغّال بعد الفورمات.</span>
+            <span class="d">كود الجهاز مبني من معرّفات العتاد والفيرموير (SMBIOS UUID، المعالج، سيريال قرص النظام)، مش من مسار مجلد ولا اسم ملف، وكود التفعيل بيتحقق منه أوفلاين بمفتاح عام. يعني العميل اللي بيعمل ويندوز من الأول مش بيتقفل عليه البرنامج، ومجلد البرنامج المنسوخ ما بيعملش على جهاز تاني.</span>
+          </li>
+          <li>
+            <span class="t">كل رقم بيرجع لملف وسطر.</span>
+            <span class="d">كل سطر محتفظ بالملف ورقم السطر اللي جاي منهم، والتعديلات اليدوية ظاهرة، وسجل التغييرات سلسلة قابلة للتحقق.</span>
+          </li>
+        </ul>
+
+        <h3>تحت الغطاء</h3>
+        <ul class="stack">
+          <li>بايثون 3.11 مع رَنتايم مضمّن: العميل بيثبّت setup.exe واحد ومش محتاج أي حاجة تانية على الجهاز، لا بايثون ولا أوفيس ولا إنترنت.</li>
+          <li>قاعدة بيانات SQLite محلية، وإعدادات أعمدة لكل عميل، ونسخة احتياطية محمية بكلمة سر بترجّع الحساب كله.</li>
+          <li>Excel و CSV دخل، وتقارير Excel و PDF خرج.</li>
+          <li>مثبّت ويندوز بيتبني على GitHub Actions. خمسة workflows، منها إثبات للترخيص بيثبّت الـ setup.exe الناتج على جهازين ويندوز منفصلين ويختبر الفترة التجريبية وكود التفعيل وربط الجهاز والطرق المعتادة للتحايل عليه.</li>
+          <li>اختبارات pytest واختبارات conformance، مع فحص للواجهة وإثبات للترقية، كلها بتشتغل في الـ CI.</li>
+        </ul>
+
+        <div class="note" style="margin-top:26px">
+          <b>الكود مش منشور.</b> رصد برنامج تجاري ومش بنشر كوده. بس أوريك المعمارية والاختبارات وطريقة الإصدار في مكالمة.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="rule"></div>
+      <div style="padding-top:40px">
+        <h2>طريقة شغلي</h2>
+        <p>ببدأ من الملفات اللي عندك فعلًا، مش من بيانات تجريبية. قبل ما أكتب كود، بقرأ شهر كامل من الملفات الحقيقية وبكتب كل حالة مش متوافقة، وبعدها أبني البرنامج بحيث يرفض يخمّن في أي مكان التخمين فيه بيكلّف فلوس.</p>
+        <p>اللي أقدر آخده: أداة ويندوز بتقرأ ملفات Excel وتجاوب على سؤال واحد صح، أو تطبيق ويب داخلي، أو شغل البيانات اللي في النص، تنظيف ومطابقة وتقارير لملفات ما اتعملتش أصلًا عشان تتكلم مع بعض.</p>
+        <p>مشروع واحد معروض كامل، مش ستة معروضين كشعارات. ولو عايز تشوف طريقة شغلي قبل ما تشغّلني، اطلب مني جولة في الكود.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="rule"></div>
+      <div style="padding-top:40px">
+        <h2>تواصل معايا</h2>
+        <p class="sub">قولّي ملفاتك شكلها إيه وإيه السؤال اللي محتاج جوابه، وهرد عليك بنطاق وسعر وميعاد تسليم.</p>
+        <div class="contact">
+          <div class="ph"><span class="k">الإيميل</span><span class="v">[ الإيميل — يُضاف هنا ]</span></div>
+          <div class="ph"><span class="k">واتساب</span><span class="v">[ واتساب — يُضاف هنا ]</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap"><p>زياد محمد · القاهرة، مصر · <span id="year-ar">2026</span></p></div>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var body = document.body;
+  var html = document.documentElement;
+  var buttons = document.querySelectorAll('.switch button');
+  var titles = {
+    en: 'Ziad Mohammed — software developer',
+    ar: 'زياد محمد — مطوّر برمجيات'
+  };
+  function apply(lang, remember) {
+    body.setAttribute('data-lang', lang);
+    html.setAttribute('lang', lang);
+    html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    document.title = titles[lang];
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-set') === lang ? 'true' : 'false');
+    }
+    if (remember) { try { localStorage.setItem('lang', lang); } catch (e) {} }
+  }
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function () { apply(this.getAttribute('data-set'), true); });
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  if (saved === 'ar' || saved === 'en') { apply(saved, false); }
+})();
+</script>
+</body>
+</html>
