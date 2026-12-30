@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>زياد محمد — مبرمج أنظمة</title>
-<meta name="description" content="مبرمج أنظمة من القاهرة. أنظمة إدارة، ولوحات تحكم، وأدوات بتحوّل الشغل اليدوي لأوتوماتيك: Executive BI، VEN+، رصد، Vendoor Intelligence.">
+<title>زياد محمد — أنظمة بتشغّل شغل الشركات</title>
+<meta name="description" content="ببني الأنظمة اللي الشركات بتشغّل بيها شغلها كل يوم: توزيع، ومتابعة، ومحاسبة، ومراجعة أرقام. من أول فهم الشغل الحقيقي لحد آخر سطر كود.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="زياد محمد — مبرمج أنظمة">
-<meta property="og:description" content="مبرمج أنظمة من القاهرة. أنظمة إدارة، ولوحات تحكم، وأدوات بتحوّل الشغل اليدوي لأوتوماتيك: Executive BI، VEN+، رصد، Vendoor Intelligence.">
+<meta property="og:title" content="زياد محمد — أنظمة بتشغّل شغل الشركات">
+<meta property="og:description" content="ببني الأنظمة اللي الشركات بتشغّل بيها شغلها كل يوم: توزيع، ومتابعة، ومحاسبة، ومراجعة أرقام. من أول فهم الشغل الحقيقي لحد آخر سطر كود.">
 <meta property="og:image" content="https://drziadmoha123-design.github.io/assets/execbi-5-allocation.webp">
 <meta property="og:url" content="https://drziadmoha123-design.github.io/">
 <meta name="theme-color" content="#101d28">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101d28'/%3E%3Ctext x='32' y='44' font-family='Tahoma,Arial' font-size='34' font-weight='700' fill='%23f7f5f0' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
 <style>
+
   :root{
     --ink:#101d28;
     --body:#2b3843;
@@ -65,7 +66,7 @@
   .switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
 
   /* hero */
-  .hero{padding:58px 0 34px}
+  .hero{padding:58px 22px 34px}
   .hero .eyebrow{margin-bottom:.6rem}
   .hero h1{font-size:clamp(2.1rem,6vw,3rem);margin:0 0 .8rem;letter-spacing:-.015em}
   .hero .lede{font-size:clamp(1.05rem,2.2vw,1.25rem);color:var(--body);max-width:44ch;margin:0}
@@ -125,12 +126,60 @@
     body{font-size:16.5px}
     html[lang="ar"] body{font-size:17px}
     .wrap{padding:0 18px}
-    .hero{padding:38px 0 26px}
+    .hero{padding:38px 18px 26px}
     .gallery{grid-template-columns:1fr;gap:14px}
     .nav{display:none}
     .proj{padding:34px 0 14px}
     .ccard{min-width:100%}
   }
+
+
+  /* hero actions */
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.7rem}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 24px;font-size:.98rem;font-weight:600;border:1px solid transparent}
+  .btn:hover{text-decoration:none}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#8d4209}
+  .btn-ghost{border-color:var(--line);background:#fff;color:var(--ink)}
+  .btn-ghost:hover{border-color:#c9c0ae;color:var(--accent)}
+
+  /* numbers strip */
+  .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+  .stats .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+  .stat{padding:24px 12px;text-align:center;border-inline-start:1px solid var(--line)}
+  .stat:first-child{border-inline-start:0}
+  .stat .num{display:block;font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:700;color:var(--ink);line-height:1.1}
+  .stat .lbl{display:block;font-size:.82rem;color:var(--muted);margin-top:.4rem;line-height:1.5}
+
+  /* outcomes */
+  .outcomes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:1.5rem}
+  .outcome{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:20px 22px}
+  .outcome h3{font-size:1rem;margin:0 0 .45rem;color:var(--ink)}
+  .outcome p{margin:0;font-size:.96rem}
+
+  /* steps */
+  .steps{list-style:none;padding:0;margin:1.5rem 0 0;counter-reset:st}
+  .steps li{counter-increment:st;position:relative;padding-inline-start:46px;margin-bottom:1.15rem;max-width:68ch}
+  .steps li:before{content:counter(st);position:absolute;inset-inline-start:0;top:2px;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:700;line-height:1}
+  .steps h3{font-size:.98rem;margin:0 0 .2rem}
+  .steps p{margin:0;font-size:.96rem}
+  .narrow{max-width:68ch}
+
+  /* result line */
+  .result{border-inline-start:3px solid var(--accent);padding-inline-start:16px;margin:0 0 1.7rem;max-width:66ch}
+  .result .k{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:.3rem}
+  html[lang="ar"] .result .k{letter-spacing:0;font-size:.92rem}
+  .result p{margin:0;font-size:1.05rem;color:var(--ink)}
+
+  @media (max-width:680px){
+    .stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .stat{border:0;padding:18px 10px}
+    .stat:nth-child(5){grid-column:1/-1;border-top:1px solid var(--line)}
+    .outcomes{grid-template-columns:1fr}
+    .cta{flex-direction:column}
+    .btn{width:100%;justify-content:center}
+  }
+
 </style>
 </head>
 <body data-lang="ar">
@@ -138,7 +187,7 @@
 <a class="brand" href="#top-ar">Ziad<span class="dot">.</span></a>
 <nav class="nav">
 <a href="#execbi-ar" class="ar-only">المشاريع</a><a href="#execbi-en" class="en-only">Work</a>
-<a href="#about-ar" class="ar-only">نبذة</a><a href="#about-en" class="en-only">About</a>
+<a href="#how-ar" class="ar-only">إزاي بشتغل</a><a href="#how-en" class="en-only">How I work</a>
 <a href="#contact-ar" class="ar-only">تواصل</a><a href="#contact-en" class="en-only">Contact</a>
 </nav>
 <div class="switch" role="group" aria-label="Language">
@@ -149,28 +198,58 @@
 <main>
 <div class="block-ar" id="top-ar">
 <div class="wrap hero">
-<p class="eyebrow">مبرمج أنظمة · القاهرة، مصر</p>
-<h1>زياد محمد</h1>
-<p class="lede">مبرمج أنظمة من القاهرة. ببني البرامج اللي بتشغّل شغل الشركات اليومي: أنظمة إدارة، ولوحات تحكم، وأدوات بتحوّل الشغل اليدوي لأوتوماتيك.</p>
+<p class="eyebrow">أنظمة للشركات · القاهرة، مصر</p>
+<h1>بحوّل شغل شركتك اليدوي لنظام بيشتغل لوحده.</h1>
+<p class="lede">بمسك المشروع من أوله لآخره: أفهم شغلك الحقيقي، أصمم، أكتب الكود، أنشره، وأسلّم حاجة فريقك بيفتحها كل صباح.</p>
+<div class="cta">
+<a class="btn btn-primary" href="https://wa.me/201200551015">كلمني على واتساب</a>
+<a class="btn btn-ghost" href="#execbi-ar">شوف شغلي</a>
 </div>
+</div>
+
+<div class="stats"><div class="wrap">
+<div class="stat"><span class="num">4</span><span class="lbl">أنظمة كاملة، من أولها لآخرها</span></div>
+<div class="stat"><span class="num">160</span><span class="lbl">نقطة ربط في أكبر نظام</span></div>
+<div class="stat"><span class="num">55</span><span class="lbl">جدول في قاعدة بياناته</span></div>
+<div class="stat"><span class="num">5</span><span class="lbl">أدوار صلاحيات</span></div>
+<div class="stat"><span class="num">78</span><span class="lbl">ملف اختبار</span></div>
+</div></div>
+
 <section class="band" id="about-ar">
 <div class="wrap about">
 <h2>نبذة</h2>
-<p>اشتغلت لوحدي على أنظمة كاملة استخدمتها فرق شغالة كل يوم — نظام إدارة وتوزيع لفرق خدمة العملاء، ولوحة تحكم متجر إلكتروني، وبرنامج ويندوز لمراجعة حسابات شركات الشحن.</p>
-<p>بشتغل على المشروع من أوله لآخره: أفهم الشغل الحقيقي، وأصمم، وأكتب الكود، وأسلّم حاجة شغالة مش عرض تقديمي.</p>
-<p>بسلّم على مراحل، وبتكلم معاك باللي بيفهمه شغلك مش بالمصطلحات.</p>
-<p class="meta-label">الستاك</p>
-<ul class="tech"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>NestJS</li><li>PostgreSQL</li><li>Supabase</li><li>Python</li><li>Flutter</li><li>Tailwind CSS</li><li>RTL</li><li>Docker</li><li>Playwright</li></ul>
+<p>ببني الأنظمة اللي الشركات بتشغّل بيها شغلها كل يوم.</p>
+<p>مش بصفحة بتتكلم مع API حد تاني وخلاص. بمسك المشروع من أوله لآخره: أفهم الشغل الحقيقي، أصمم، أكتب الكود، أنشره، وأسلم حاجة الناس بتستخدمها فعلاً.</p>
+<p>اشتغلت لوحدي على أنظمة كاملة استخدمتها فرق شغالة كل يوم: نظام توزيع ومتابعة لفرق كول سنتر بيتعامل مع أكتر من ألف أوردر في اليوم، ولوحة تحكم متجر بتمسك دورة البيع من المنتج للتحصيل، وبرنامج ويندوز بيراجع تسويات شركات الشحن ويطلّع الفرق اللي بيضيع.</p>
+<p>بسلّم على مراحل، وبتكلم بلغة الشغل مش بالمصطلحات. وأول سؤال بسأله مش «عايز إيه» — «شغلك بيشتغل إزاي، وفين بيضيع وقتك».</p>
 </div>
 </section>
+
+<section class="band" id="outcomes-ar">
+<div class="wrap proj">
+<p class="eyebrow">اللي بتاخده</p>
+<h2>إيه اللي بيحصل لما تشتغل معايا</h2>
+<div class="outcomes">
+<div class="outcome"><h3>بتشوف حاجة شغالة من أول أسبوع.</h3><p>ببدأ من ملفاتك الحقيقية، مش من بيانات تجريبية، وأول نسخة بتطلع على شغل حقيقي عندك.</p></div>
+<div class="outcome"><h3>الأرقام اللي بتطلع منها تتوقف عليها.</h3><p>النظام بيرفض يخمّن. لو المستند ناقص، بيقول ناقص، بدل ما يطلع رقم غلط واثق من نفسه.</p></div>
+<div class="outcome"><h3>الشغل اللي كان بيتعمل بإيدين بيتعمل لوحده.</h3><p>توزيع، ومطابقة، وتقارير، ومتابعة: كلها بتشتغل من غير ما حد يفتح ملف في آخر اليوم.</p></div>
+<div class="outcome"><h3>بتستلم على مراحل، مش مرة واحدة.</h3><p>كل مرحلة شغالة لوحدها وبتجربها قبل ما نروح للي بعدها، فمفيش انتظار أسابيع عشان تشوف حاجة.</p></div>
+</div>
+</div>
+</section>
+
 <section class="band" id="execbi-ar">
 <div class="wrap proj">
 <p class="eyebrow">نظام إدارة وتوزيع · ويب</p>
 <h2><span dir="ltr">Executive BI</span></h2>
 <p class="sub">نظام تشغيل وإدارة أداء لفرق خدمة العملاء</p>
+<div class="result">
+<span class="k">النتيجة</span>
+<p>1,030 أوردر في البركة اتوزّعوا على 19 موظف في 6 حسابات بقواعد، والأداء بقى رقم واحد متفق عليه — بدل لوجات نصية كل واحد بيقراها غير التاني.</p>
+</div>
 <div class="row">
 <h3>المشكلة</h3>
-<p>شركة أوردرات عندها فريق كول سنتر بيستقبل ويتابع مئات الأوردرات يوميًا. الأوردرات كانت بتتوزع يدوي، والأداء كان بيتقاس من لوجات نصية عربية. النتيجة: أوردرات بتضيع، وأرقام مش متفق عليها، وقرارات على بيانات مش دقيقة.</p>
+<p>شركة أوردرات عندها فريق كول سنتر بيستقبل ويتابع مئات الأوردرات يوميًا. التوزيع كان بالإيد، والأداء بيتقاس من لوجات نصية عربية. النتيجة: أوردرات بتضيع، وأرقام مش متفق عليها، وقرارات على بيانات مش دقيقة.</p>
 </div>
 <div class="row">
 <h3>الحل</h3>
@@ -189,15 +268,11 @@
 </div>
 <div class="row">
 <h3>الجزء الصعب</h3>
-<p>محرك توزيع بأربع أوضاع (متوقف / ظل / معاينة / شغال). وضع الظل بيوزّع على الورق من غير ما يلمس الواقع. كل توزيع بيترجع، وكل قرار بيتفسّر، وفيه بصمة بتمنع تكرار نفس التوزيع.</p>
+<p>محرك توزيع بأربع أوضاع: متوقف، ظل، معاينة، شغال. وضع الظل بيوزّع على الورق من غير ما يلمس الواقع، وكل توزيع بيترجع، وكل قرار بيتفسر، وبصمة بتمنع تكرار نفس التوزيع مرتين.</p>
 </div>
 <div class="row">
 <h3>الدقة</h3>
-<p>كل تغيير حالة بيتحسب مرة واحدة لكل أوردر وموظف وحالة — فالمؤشرات مش مضخمة. ولو مفيش بيانات، النظام بيقول «مفيش بيانات» مش «صفر».</p>
-</div>
-<div class="row">
-<h3>الحجم</h3>
-<p>160 endpoint، 55 جدول، 5 أدوار صلاحيات، 78 ملف اختبار.</p>
+<p>كل تغيير حالة بيتحسب مرة واحدة لكل أوردر وموظف وحالة، فالمؤشرات مش مضخمة. ولو مفيش بيانات، النظام بيقول «مفيش بيانات» مش «صفر».</p>
 </div>
 <p class="meta-label">التقنيات</p>
 <ul class="tech"><li>Node.js</li><li>Express</li><li>SQLite</li><li>JavaScript</li></ul>
@@ -236,14 +311,19 @@
 <p class="gnote">الصور من نسخة عرض ببيانات تجريبية؛ أسماء الموظفين والحسابات وهمية.</p>
 </div>
 </section>
+
 <section class="band" id="ven-ar">
 <div class="wrap proj">
 <p class="eyebrow">لوحة تحكم · ويب</p>
 <h2><span dir="ltr">VEN+</span></h2>
 <p class="sub">لوحة تحكم متجر إلكتروني</p>
+<div class="result">
+<span class="k">النتيجة</span>
+<p>المتجر بقى بيدير الطلبات والمخزون والسلات المتروكة من مكان واحد، والمبلغ المطلوب تحصيله عند التسليم ظاهر في كل أوردر — بدل طلبات على واتساب ومخزون في شيت.</p>
+</div>
 <div class="row">
 <h3>المشكلة</h3>
-<p>صاحب متجر أونلاين بيدير كل حاجة من مكانين — الطلبات على واتساب، والمخزون في شيت، والسلات اللي بتتساب مش عارف بيها.</p>
+<p>صاحب متجر أونلاين بيدير كل حاجة من مكانين: الطلبات على واتساب، والمخزون في شيت، والسلات اللي بتتساب مش عارف بيها.</p>
 </div>
 <div class="row">
 <h3>الحل</h3>
@@ -261,7 +341,7 @@
 </div>
 <div class="row">
 <h3>الجزء المميز</h3>
-<p>شاشة السلات المتروكة. كل سلة بقيمتها والمنتجات اللي كان اختارها وبقالها قد إيه مستنية، وحالتها (جديدة، لم يتم التواصل، تم التواصل، مفاوضة، متردد، ملغاة، منتهية)، وجنبها زرار واتساب واتصال. الشاشة دي مش بتعرض مشكلة — بتعرض شغل تتعمل.</p>
+<p>شاشة السلات المتروكة. كل سلة بقيمتها والمنتجات اللي كان اختارها وبقالها قد إيه مستنية، وحالتها، وجنبها زرار واتساب واتصال. الشاشة دي مش بتعرض مشكلة — بتعرض شغل تتعمل.</p>
 </div>
 <p class="meta-label">التقنيات</p>
 <ul class="tech"><li>React</li><li>TypeScript</li></ul>
@@ -294,11 +374,16 @@
 <p class="gnote">الصور من نسخة عرض ببيانات تجريبية؛ أسماء الموظفين والحسابات وهمية.</p>
 </div>
 </section>
+
 <section class="band" id="rasd-ar">
 <div class="wrap proj">
 <p class="eyebrow">برنامج ويندوز · واجهة عربية · يعمل بدون إنترنت</p>
 <h2>رصد</h2>
 <p class="sub">نظام مراجعة تسويات شركات الشحن</p>
+<div class="result">
+<span class="k">النتيجة</span>
+<p>التاجر بقى يعرف في دقيقة الشركة مديونة بكام وإيه اللي ضاع — بدل ما يراجع كشف التسوية بعينه، أو ما يراجعوش خالص.</p>
+</div>
 <div class="row">
 <h3>المشكلة</h3>
 <p>التاجر اللي بيبيع بدفع عند الاستلام بيستلم تسوية من شركة الشحن، وبيراجعها بعينه أو مش بيراجعها خالص. الفرق بيضيع.</p>
@@ -359,11 +444,16 @@
 <p class="gnote">الصور من نسخة عرض ببيانات تجريبية؛ أسماء الموظفين والحسابات وهمية.</p>
 </div>
 </section>
+
 <section class="band" id="vendoor-ar">
 <div class="wrap proj">
 <p class="eyebrow">نظام مراقبة · ويب</p>
 <h2><span dir="ltr">Vendoor Intelligence</span></h2>
 <p class="sub">نظام مراقبة عمليات ومخاطر تشغيلية</p>
+<div class="result">
+<span class="k">النتيجة</span>
+<p>المدير بقى شايف الأوردر الواقف، واللي مكتوب على أكتر من مخزن، واللي من غير رقم بديل — قبل ما يبقوا خسارة.</p>
+</div>
 <div class="row">
 <p>شركة أوردرات بتشحن مئات الأوردرات يوميًا، والمدير مش شايف الأوردر اللي واقف، ولا اللي مكتوب على أكتر من مخزن، ولا اللي من غير رقم تليفون بديل.</p>
 </div>
@@ -374,10 +464,36 @@
 <ul class="tech"><li>React</li><li>Supabase (PostgreSQL)</li><li>xlsx</li></ul>
 </div>
 </section>
+
+<section class="band" id="how-ar">
+<div class="wrap proj">
+<p class="eyebrow">طريقة الشغل</p>
+<h2>إزاي بشتغل</h2>
+<ol class="steps">
+<li><h3>أفهم الشغل الحقيقي</h3><p>بقرأ ملفاتك وشهر كامل من شغلك، وأكتب كل حالة مش متوافقة. قبل أي سطر كود.</p></li>
+<li><h3>أصمم على الورق</h3><p>الشاشات والقواعد والقرارات اللي بتتاخد في كل خطوة، ونتفق عليها قبل ما تتكتب.</p></li>
+<li><h3>أكتب الكود وأختبره</h3><p>اختبارات على المنطق اللي بيمسك الفلوس والأرقام، مش على الشكل بس.</p></li>
+<li><h3>أسلّم على مراحل</h3><p>كل مرحلة بتطلع شغالة وبتجربها على بياناتك، قبل ما نبدأ اللي بعدها.</p></li>
+</ol>
+<p class="narrow">وأول سؤال بسأله مش «عايز إيه» — «شغلك بيشتغل إزاي، وفين بيضيع وقتك». وبتكلم بلغة الشغل، مش بالمصطلحات.</p>
+</div>
+</section>
+
+<section class="band" id="stack-ar">
+<div class="wrap about">
+<h2>الستاك</h2>
+<ul class="tech"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>NestJS</li><li>PostgreSQL</li><li>Supabase</li><li>Python</li><li>Flutter</li><li>Tailwind CSS</li><li>RTL</li><li>Docker</li><li>Playwright</li></ul>
+</div>
+</section>
+
 <section class="band" id="contact-ar">
 <div class="wrap contact">
-<h2>تواصل</h2>
-<p class="sub">ابعتلي الملفات اللي عندك والسؤال اللي عايز إجابة عليه، وهرد عليك بنطاق وسعر وميعاد تسليم.</p>
+<h2>كلمني</h2>
+<p class="sub">قولّي شغلك بيعمل إيه النهاردة، وإيه اللي بيضيع فيه وقتك. هرد عليك بنطاق وسعر وميعاد تسليم.</p>
+<div class="cta">
+<a class="btn btn-primary" href="https://wa.me/201200551015">واتساب</a>
+<a class="btn btn-ghost" href="mailto:drziadmoha123@gmail.com">إيميل</a>
+</div>
 <div class="ccards">
 <div class="ccard"><span class="k">إيميل</span><a class="v" dir="ltr" href="mailto:drziadmoha123@gmail.com">drziadmoha123@gmail.com</a></div>
 <div class="ccard"><span class="k">واتساب</span><a class="v" dir="ltr" href="https://wa.me/201200551015">+20 120 055 1015</a></div>
@@ -385,25 +501,55 @@
 </div>
 <div class="block-en" id="top-en">
 <div class="wrap hero">
-<p class="eyebrow">Systems developer · Cairo, Egypt</p>
-<h1>Ziad Mohammed</h1>
-<p class="lede">A systems developer from Cairo. I build the software a company runs its day on: management systems, control panels, and tools that turn manual work into automatic work.</p>
+<p class="eyebrow">Systems for companies · Cairo, Egypt</p>
+<h1>I turn your company&#x27;s manual work into software that does it.</h1>
+<p class="lede">I take the project end to end: understand the real work, design it, write the code, ship it, and deliver something your team opens every morning.</p>
+<div class="cta">
+<a class="btn btn-primary" href="https://wa.me/201200551015">Message me on WhatsApp</a>
+<a class="btn btn-ghost" href="#execbi-en">See my work</a>
 </div>
+</div>
+
+<div class="stats"><div class="wrap">
+<div class="stat"><span class="num">4</span><span class="lbl">complete systems, start to finish</span></div>
+<div class="stat"><span class="num">160</span><span class="lbl">endpoints in the largest one</span></div>
+<div class="stat"><span class="num">55</span><span class="lbl">database tables in it</span></div>
+<div class="stat"><span class="num">5</span><span class="lbl">permission roles</span></div>
+<div class="stat"><span class="num">78</span><span class="lbl">test files</span></div>
+</div></div>
+
 <section class="band" id="about-en">
 <div class="wrap about">
 <h2>About</h2>
-<p>I have built complete systems alone that working teams used every day — a management and allocation system for call-centre teams, an online shop&#x27;s control panel, and a Windows program for checking courier company accounts.</p>
-<p>I take a project from the start to the end: I understand the real work, design it, write the code, and deliver something that runs, not a slide deck.</p>
-<p>I deliver in stages, and I talk to you in the language of your business, not in jargon.</p>
-<p class="meta-label">Stack</p>
-<ul class="tech"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>NestJS</li><li>PostgreSQL</li><li>Supabase</li><li>Python</li><li>Flutter</li><li>Tailwind CSS</li><li>RTL</li><li>Docker</li><li>Playwright</li></ul>
+<p>I build the systems a company runs its day on.</p>
+<p>Not a page that talks to somebody else&#x27;s API. I take a project end to end: understand the real work, design it, write the code, ship it, and deliver something people actually use every day.</p>
+<p>I have built complete systems alone that working teams used daily: an allocation and tracking system for call-centre teams handling more than a thousand orders a day, a shop control panel that holds the whole sale from product to collection, and a Windows program that reconciles courier settlements and surfaces the money that goes missing.</p>
+<p>I deliver in stages, and I talk in the language of the business, not in jargon. My first question is not what you want built. It is how your work runs today, and where it loses time.</p>
 </div>
 </section>
+
+<section class="band" id="outcomes-en">
+<div class="wrap proj">
+<p class="eyebrow">What you get</p>
+<h2>What happens when you work with me</h2>
+<div class="outcomes">
+<div class="outcome"><h3>You see something working in the first week.</h3><p>I start from your real files, not from sample data, and the first version runs on your actual work.</p></div>
+<div class="outcome"><h3>You can stand behind the numbers.</h3><p>The system refuses to guess. When a document is missing it says so, instead of printing a confident wrong figure.</p></div>
+<div class="outcome"><h3>Work that took two people happens on its own.</h3><p>Allocation, matching, reports and follow-up run without anyone opening a file at the end of the day.</p></div>
+<div class="outcome"><h3>You get it in stages, not all at once.</h3><p>Each stage runs on its own and you try it before we start the next, so nothing means waiting weeks to see something.</p></div>
+</div>
+</div>
+</section>
+
 <section class="band" id="execbi-en">
 <div class="wrap proj">
 <p class="eyebrow">Management and allocation system · web</p>
 <h2><span dir="ltr">Executive BI</span></h2>
 <p class="sub">An operating and performance system for customer-service teams</p>
+<div class="result">
+<span class="k">Result</span>
+<p>1,030 orders in the pool allocated across 19 employees and 6 accounts by rule, and one agreed performance figure, instead of Arabic text logs that no two people read the same way.</p>
+</div>
 <div class="row">
 <h3>The problem</h3>
 <p>An orders company whose call-centre team takes in and chases hundreds of orders a day. Orders were handed out by hand, and performance was measured out of Arabic text logs. The result: orders went missing, no two people agreed on the numbers, and decisions rested on data that was not accurate.</p>
@@ -425,15 +571,11 @@
 </div>
 <div class="row">
 <h3>The hard part</h3>
-<p>An allocation engine with four modes (off / shadow / preview / live). Shadow mode allocates on paper without touching reality. Every allocation can be rolled back, every decision is explained, and a fingerprint stops the same allocation being run twice.</p>
+<p>An allocation engine with four modes: off, shadow, preview, live. Shadow mode allocates on paper without touching reality. Every allocation can be rolled back, every decision is explained, and a fingerprint stops the same allocation being run twice.</p>
 </div>
 <div class="row">
 <h3>Accuracy</h3>
 <p>Every status change is counted once per order, employee and status, so the metrics are not inflated. And when there is no data, the system says “no data” rather than “zero”.</p>
-</div>
-<div class="row">
-<h3>Scale</h3>
-<p>160 endpoints, 55 tables, 5 permission roles, 78 test files.</p>
 </div>
 <p class="meta-label">Stack</p>
 <ul class="tech"><li>Node.js</li><li>Express</li><li>SQLite</li><li>JavaScript</li></ul>
@@ -472,11 +614,16 @@
 <p class="gnote">Screens are from a demo build with sample data; employee and account names are fictional.</p>
 </div>
 </section>
+
 <section class="band" id="ven-en">
 <div class="wrap proj">
 <p class="eyebrow">Control panel · web</p>
 <h2><span dir="ltr">VEN+</span></h2>
 <p class="sub">An online shop&#x27;s control panel</p>
+<div class="result">
+<span class="k">Result</span>
+<p>The shop runs orders, stock and abandoned carts from one place, with the amount to collect on delivery visible on every order, instead of orders on WhatsApp and stock in a spreadsheet.</p>
+</div>
 <div class="row">
 <h3>The problem</h3>
 <p>An online shop owner runs everything from two places: orders on WhatsApp, stock in a spreadsheet, and the carts people leave behind are invisible to him.</p>
@@ -497,7 +644,7 @@
 </div>
 <div class="row">
 <h3>The standout</h3>
-<p>The abandoned-carts screen. Every cart with its value, the products that were chosen, how long it has been waiting, and its state (new, not contacted, contacted, negotiating, hesitant, cancelled, expired), with a WhatsApp button and a call button beside it. That screen does not show a problem — it shows work to be done.</p>
+<p>The abandoned-carts screen. Every cart with its value, the products that were chosen, how long it has been waiting, and its state, with a WhatsApp button and a call button beside it. That screen does not show a problem. It shows work to be done.</p>
 </div>
 <p class="meta-label">Stack</p>
 <ul class="tech"><li>React</li><li>TypeScript</li></ul>
@@ -530,11 +677,16 @@
 <p class="gnote">Screens are from a demo build with sample data; employee and account names are fictional.</p>
 </div>
 </section>
+
 <section class="band" id="rasd-en">
 <div class="wrap proj">
 <p class="eyebrow">Windows program · Arabic interface · runs offline</p>
 <h2>رصد (Rasd)</h2>
 <p class="sub">Reconciling courier company settlements</p>
+<div class="result">
+<span class="k">Result</span>
+<p>The merchant knows in a minute how much the courier owes and what went missing, instead of checking the settlement by eye, or not checking it at all.</p>
+</div>
 <div class="row">
 <h3>The problem</h3>
 <p>A merchant who sells cash on delivery gets a settlement from the courier company and checks it by eye, or does not check it at all. The difference goes missing.</p>
@@ -595,11 +747,16 @@
 <p class="gnote">Screens are from a demo build with sample data; employee and account names are fictional.</p>
 </div>
 </section>
+
 <section class="band" id="vendoor-en">
 <div class="wrap proj">
 <p class="eyebrow">Monitoring system · web</p>
 <h2><span dir="ltr">Vendoor Intelligence</span></h2>
 <p class="sub">Operations and operational-risk monitoring</p>
+<div class="result">
+<span class="k">Result</span>
+<p>The manager sees the stuck order, the one written against more than one warehouse, and the one with no alternate phone, before they turn into losses.</p>
+</div>
 <div class="row">
 <p>An orders company shipping hundreds of orders a day, where the manager cannot see the order that is stuck, the one written against more than one warehouse, or the one with no alternate phone number.</p>
 </div>
@@ -610,10 +767,36 @@
 <ul class="tech"><li>React</li><li>Supabase (PostgreSQL)</li><li>xlsx</li></ul>
 </div>
 </section>
+
+<section class="band" id="how-en">
+<div class="wrap proj">
+<p class="eyebrow">How the work runs</p>
+<h2>How I work</h2>
+<ol class="steps">
+<li><h3>I learn the real work</h3><p>I read your files and a full month of your work, and write down every case that does not fit. Before a line of code.</p></li>
+<li><h3>I design on paper</h3><p>The screens, the rules and the decision taken at each step, agreed before anything is written.</p></li>
+<li><h3>I write the code and test it</h3><p>Tests on the logic that holds the money and the numbers, not just on how it looks.</p></li>
+<li><h3>I deliver in stages</h3><p>Every stage runs, and you try it on your own data before we start the next.</p></li>
+</ol>
+<p class="narrow">My first question is not what you want built. It is how your work runs today, and where it loses time. And I talk in the language of the business, not in jargon.</p>
+</div>
+</section>
+
+<section class="band" id="stack-en">
+<div class="wrap about">
+<h2>Stack</h2>
+<ul class="tech"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>NestJS</li><li>PostgreSQL</li><li>Supabase</li><li>Python</li><li>Flutter</li><li>Tailwind CSS</li><li>RTL</li><li>Docker</li><li>Playwright</li></ul>
+</div>
+</section>
+
 <section class="band" id="contact-en">
 <div class="wrap contact">
-<h2>Get in touch</h2>
-<p class="sub">Send me the files you have and the question you need answered, and I&#x27;ll reply with a scope, a price and a delivery date.</p>
+<h2>Talk to me</h2>
+<p class="sub">Tell me what your work looks like today and where it loses time. I&#x27;ll reply with a scope, a price and a delivery date.</p>
+<div class="cta">
+<a class="btn btn-primary" href="https://wa.me/201200551015">WhatsApp</a>
+<a class="btn btn-ghost" href="mailto:drziadmoha123@gmail.com">Email</a>
+</div>
 <div class="ccards">
 <div class="ccard"><span class="k">Email</span><a class="v" dir="ltr" href="mailto:drziadmoha123@gmail.com">drziadmoha123@gmail.com</a></div>
 <div class="ccard"><span class="k">WhatsApp</span><a class="v" dir="ltr" href="https://wa.me/201200551015">+20 120 055 1015</a></div>
@@ -632,9 +815,9 @@
     document.body.dataset.lang = l;
     document.documentElement.lang = l;
     document.documentElement.dir = (l === 'ar') ? 'rtl' : 'ltr';
-    document.title = (l === 'ar') ? "زياد محمد — مبرمج أنظمة" : "Ziad Mohammed — systems developer";
+    document.title = (l === 'ar') ? "زياد محمد — أنظمة بتشغّل شغل الشركات" : "Ziad Mohammed — systems that run a company's work";
     var d = document.querySelector('meta[name="description"]');
-    if (d) d.setAttribute('content', (l === 'ar') ? "مبرمج أنظمة من القاهرة. أنظمة إدارة، ولوحات تحكم، وأدوات بتحوّل الشغل اليدوي لأوتوماتيك: Executive BI، VEN+، رصد، Vendoor Intelligence." : "A systems developer from Cairo. Management systems, control panels and tools that turn manual work into automatic work: Executive BI, VEN+, Rasd, Vendoor Intelligence.");
+    if (d) d.setAttribute('content', (l === 'ar') ? "ببني الأنظمة اللي الشركات بتشغّل بيها شغلها كل يوم: توزيع، ومتابعة، ومحاسبة، ومراجعة أرقام. من أول فهم الشغل الحقيقي لحد آخر سطر كود." : "I build the systems a company runs its day on: allocation, tracking, reconciliation and reporting. From understanding the real work to the last line of code.");
     var bs = document.querySelectorAll('[data-setlang]');
     for (var i = 0; i < bs.length; i++) {
       bs[i].setAttribute('aria-pressed', bs[i].getAttribute('data-setlang') === l ? 'true' : 'false');
