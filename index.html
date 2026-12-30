@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>زياد محمد — مبرمج أنظمة</title>
-<meta name="description" content="مبرمج أنظمة من القاهرة. أنظمة إدارة، ولوحات تحكم، وأدوات بتحوّل الشغل اليدوي لأوتوماتيك: Executive BI، VEN+، رصد، Vendoor Intelligence.">
+<meta name="description" content="مبرمج أنظمة من القاهرة. أنظمة إدارة، ولوحات تحكم، وفاتورة إلكترونية، وأدوات بتحوّل الشغل اليدوي لأوتوماتيك: انتظام، Executive BI، VEN+، رصد، Vendoor Intelligence.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="زياد محمد — مبرمج أنظمة">
-<meta property="og:description" content="مبرمج أنظمة من القاهرة. أنظمة إدارة، ولوحات تحكم، وأدوات بتحوّل الشغل اليدوي لأوتوماتيك: Executive BI، VEN+، رصد، Vendoor Intelligence.">
+<meta property="og:description" content="مبرمج أنظمة من القاهرة. أنظمة إدارة، ولوحات تحكم، وفاتورة إلكترونية، وأدوات بتحوّل الشغل اليدوي لأوتوماتيك: انتظام، Executive BI، VEN+، رصد، Vendoor Intelligence.">
 <meta property="og:image" content="https://drziadmoha123-design.github.io/assets/execbi-5-allocation.webp">
 <meta property="og:url" content="https://drziadmoha123-design.github.io/">
 <meta name="theme-color" content="#101d28">
@@ -81,6 +81,16 @@
   .proj{padding:44px 0 20px}
   .proj h2{font-size:clamp(1.6rem,4vw,2.15rem);margin:0 0 .35rem;letter-spacing:-.01em}
   .proj .sub{font-size:1.02rem;color:var(--muted);margin:0 0 1.7rem}
+.head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 .35rem}
+.head h2{margin:0}
+.try{
+  display:inline-flex;align-items:center;gap:7px;
+  border:1px solid var(--accent);background:#fff;color:var(--accent);
+  border-radius:999px;padding:6px 15px;font-size:.86rem;font-weight:600;
+  line-height:1.25;white-space:nowrap;
+}
+.try:hover{background:var(--accent);color:#fff;text-decoration:none}
+.try .arrow{font-size:.85em;line-height:1}
   .row{margin:0 0 1.15rem;max-width:66ch}
   .row h3{
     font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;
@@ -137,7 +147,7 @@
 <header class="site"><div class="wrap">
 <a class="brand" href="#top-ar">Ziad<span class="dot">.</span></a>
 <nav class="nav">
-<a href="#execbi-ar" class="ar-only">المشاريع</a><a href="#execbi-en" class="en-only">Work</a>
+<a href="#intizam-ar" class="ar-only">المشاريع</a><a href="#intizam-en" class="en-only">Work</a>
 <a href="#about-ar" class="ar-only">نبذة</a><a href="#about-en" class="en-only">About</a>
 <a href="#contact-ar" class="ar-only">تواصل</a><a href="#contact-en" class="en-only">Contact</a>
 </nav>
@@ -156,9 +166,68 @@
 <section class="band" id="about-ar">
 <div class="wrap about">
 <h2>نبذة</h2>
-<p>اشتغلت لوحدي على أنظمة كاملة استخدمتها فرق شغالة كل يوم — نظام إدارة وتوزيع لفرق خدمة العملاء، ولوحة تحكم متجر إلكتروني، وبرنامج ويندوز لمراجعة حسابات شركات الشحن.</p>
+<p>اشتغلت لوحدي على أنظمة كاملة استخدمتها فرق شغالة كل يوم — نظام إدارة وتوزيع لفرق خدمة العملاء، ولوحة تحكم متجر إلكتروني، وبرنامج ويندوز لمراجعة حسابات شركات الشحن، ونظام فاتورة إلكترونية ومحاسبة للسوق السعودي بيصدر فواتير على مواصفات المرحلة الثانية من هيئة الزكاة والضريبة والجمارك.</p>
 <p>بشتغل على المشروع من أوله لآخره: أفهم الشغل الحقيقي، وأصمم، وأكتب الكود، وأسلّم حاجة شغالة مش عرض تقديمي.</p>
 <p>بسلّم على مراحل، وبتكلم معاك باللي بيفهمه شغلك مش بالمصطلحات.</p>
+<p class="meta-label">الستاك</p>
+<ul class="tech"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>NestJS</li><li>PostgreSQL</li><li>Supabase</li><li>Python</li><li>Flutter</li><li>Tailwind CSS</li><li>RTL</li><li>Docker</li><li>Playwright</li></ul>
+</div>
+</section>
+<section class="band" id="intizam-ar">
+<div class="wrap proj">
+<p class="eyebrow">نظام محاسبة وفاتورة إلكترونية · ويب</p>
+<div class="head">
+<h2>انتظام</h2>
+<a class="try" href="https://zatca-demo-production.up.railway.app" target="_blank" rel="noopener">جرّبه <span class="arrow">↗</span></a>
+</div>
+<p class="sub">فاتورة إلكترونية ومحاسبة للسوق السعودي</p>
+<div class="row">
+<h3>المشكلة</h3>
+<p>المنشأة في السعودية مطالبة تصدر فاتورة إلكترونية على مواصفات المرحلة الثانية من هيئة الزكاة والضريبة والجمارك: فاتورة فيها QR، ومختومة، ومرقّمة بترتيب، ومربوطة باللي قبلها بتجزئة ما تتقطعش. وأغلب المنشآت الصغيرة بتطلع الفاتورة من برنامج، وبتكتب الحسابات في ملف Excel، ومافيش حاجة بتربط الاتنين ببعض.</p>
+</div>
+<div class="row">
+<h3>الحل</h3>
+<p>نظام واحد بيمسك الفاتورة والحسابات مع بعض: فواتير مبسطة وقياسية، وعملاء، ومنتجات، ومصروفات، وتقارير، وصلاحيات. الفاتورة بتتبني وبتتختم وبتاخد الـQR وبتتسلسل من جوّه النظام، مش من أداة تانية جنبه.</p>
+</div>
+<div class="row">
+<h3>بيعمله</h3>
+<ul>
+<li>فواتير مبسطة (B2C) وقياسية (B2B)، وبنود بضريبة 15% أو صفر أو معفاة أو خارج النطاق</li>
+<li>QR بترميز TLV، وتجزئة الفاتورة، وسلسلة PIH اللي بتربط كل فاتورة باللي قبلها</li>
+<li>حالة المستند زي ما رجعت من المحرك: مقبولة، مرفوضة، معلقة، مبلّغة — ومعاها رد المحرك كما وصل</li>
+<li>إلغاء بإشعار دائن، وPDF عربي جاهز للطباعة</li>
+<li>لوحة فيها فواتير النهاردة، وإيراد النهاردة، وإيراد آخر 7 أيام، ومصروفات آخر 7 أيام، وصافي بعد المصروفات، ومقارنة بالأسبوع اللي فات، وتحت آخر 5 مستندات</li>
+<li>تقارير فترة: إجمالي الفواتير، والضريبة لكل فئة، والعدد حسب الحالة</li>
+<li>صلاحيات بـ7 وحدات و5 أفعال لكل وحدة، وأربع أدوار جاهزة (مدير، محاسب، كاشير، مشاهد)، وسجل تعديلات</li>
+</ul>
+</div>
+<div class="row">
+<h3>الجزء الصعب</h3>
+<p>المحرك. النظام كله بيكلم المحرك بواجهة واحدة، ورا الواجهة دي أكتر من تنفيذ: محاكي للتجربة، ومسار ربط على مواصفات الهيئة لسه محتاج شهادة ومفتاح. اللي على اللينك شغال بالمحاكي، ومكتوب على الشاشة نفسها إن الفواتير مش بتتبعت لأي جهة — البرنامج بيرفض يبان متصل وهو مش متصل. والمسار الحقيقي بيقف برسالة واضحة لما المفتاح مش موجود، بدل ما يطلع فاتورة شكلها سليم ومش متوقّعة.</p>
+</div>
+<p class="meta-label">التقنيات</p>
+<ul class="tech"><li>Node.js</li><li>TypeScript</li><li>Docker</li><li>Chromium</li><li>Railway</li></ul>
+<div class="gallery">
+<figure class="figure wide">
+<a class="shot" href="assets/intizam-dashboard.png" target="_blank" rel="noopener">
+<img src="assets/intizam-dashboard.png" width="1440" height="1150" alt="الرئيسية: فواتير النهاردة وإيراد النهاردة وإيراد آخر 7 أيام ومصروفات آخر 7 أيام وصافي بعد المصروفات، وتحت آخر 5 مستندات وجدول آخر 7 أيام.">
+</a>
+<figcaption>الرئيسية: فواتير النهاردة، وإيراد النهاردة، وإيراد آخر 7 أيام، ومصروفات آخر 7 أيام، وصافي بعد المصروفات، ومقارنة بالأسبوع اللي فات — وكل رقم جنبه تعريفه. وتحت آخر 5 مستندات بحالتها، وعمود آخر 7 أيام.</figcaption>
+</figure>
+<figure class="figure">
+<a class="shot" href="assets/intizam-expenses.png" target="_blank" rel="noopener">
+<img src="assets/intizam-expenses.png" width="1440" height="1150" alt="المصروفات: فورم إضافة فيه التاريخ والبند والمبلغ والوصف، وتحت قائمة المصروفات ببندها ومبلغها ووصفها وتعديل وحذف.">
+</a>
+<figcaption>المصروفات: التاريخ والبند والمبلغ والوصف فوق، والقائمة تحت. الـ2,450 اللي في الرئيسية هم السطور التلاتة دول: إيجار 1,200، ورواتب 900، وتسويق 350.</figcaption>
+</figure>
+<figure class="figure">
+<a class="shot" href="assets/intizam-invoice.png" target="_blank" rel="noopener">
+<img src="assets/intizam-invoice.png" width="500" height="578" alt="فاتورة مبلّغة كما رجعت من المحرك: الحالة reported، ورقم الفاتورة، والإجمالي، ورمز QR، ومعرّف المحرك، وتجزئة الفاتورة، وجنبها أزرار PDF عربي وإشعار دائن.">
+</a>
+<figcaption>فاتورة مبلّغة كما رجعت من المحرك: الحالة <span dir="ltr">reported</span>، ورقم الفاتورة، والإجمالي، ورمز QR بيتقرأ بالجوال، ومعرّف المحرك، وتجزئة الفاتورة. وجنبها PDF عربي، ونسخة طباعة، وإلغاء بإشعار دائن.</figcaption>
+</figure>
+</div>
+<p class="gnote">الصور من نسخة ديمو بمحرك محاكي؛ المنشأة والعملاء والمبالغ تجريبية.</p>
 </div>
 </section>
 <section class="band" id="execbi-ar">
@@ -390,9 +459,68 @@
 <section class="band" id="about-en">
 <div class="wrap about">
 <h2>About</h2>
-<p>I have built complete systems alone that working teams used every day — a management and allocation system for call-centre teams, an online shop&#x27;s control panel, and a Windows program for checking courier company accounts.</p>
+<p>I have built complete systems alone that working teams used every day — a management and allocation system for call-centre teams, an online shop&#x27;s control panel, a Windows program for checking courier company accounts, and an e-invoicing and accounting system for the Saudi market that issues invoices to ZATCA phase-two specification.</p>
 <p>I take a project from the start to the end: I understand the real work, design it, write the code, and deliver something that runs, not a slide deck.</p>
 <p>I deliver in stages, and I talk to you in the language of your business, not in jargon.</p>
+<p class="meta-label">Stack</p>
+<ul class="tech"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>NestJS</li><li>PostgreSQL</li><li>Supabase</li><li>Python</li><li>Flutter</li><li>Tailwind CSS</li><li>RTL</li><li>Docker</li><li>Playwright</li></ul>
+</div>
+</section>
+<section class="band" id="intizam-en">
+<div class="wrap proj">
+<p class="eyebrow">Accounting and e-invoicing system · web</p>
+<div class="head">
+<h2>انتظام (Intizam)</h2>
+<a class="try" href="https://zatca-demo-production.up.railway.app" target="_blank" rel="noopener">Try it <span class="arrow">↗</span></a>
+</div>
+<p class="sub">E-invoicing and accounting for the Saudi market</p>
+<div class="row">
+<h3>The problem</h3>
+<p>A business in Saudi Arabia has to issue e-invoices to the phase-two specification of the Zakat, Tax and Customs Authority: an invoice carrying a QR code, stamped, numbered in sequence, and tied to the one before it by a hash chain that cannot break. Most small businesses issue the invoice out of one program, keep the accounts in a spreadsheet, and nothing joins the two.</p>
+</div>
+<div class="row">
+<h3>The solution</h3>
+<p>One system that holds the invoice and the books together: simplified and standard invoices, customers, products, expenses, reports and permissions. The invoice is built, stamped, given its QR and chained inside the system, not in a tool sitting beside it.</p>
+</div>
+<div class="row">
+<h3>What it does</h3>
+<ul>
+<li>Simplified (B2C) and standard (B2B) invoices, with lines taxed at 15%, zero-rated, exempt or out of scope</li>
+<li>QR in TLV encoding, the invoice hash, and the PIH chain that links every invoice to the one before it</li>
+<li>The document state as the engine returned it — accepted, rejected, pending, reported — with the engine&#x27;s own response beside it</li>
+<li>Cancellation by credit note, and an Arabic PDF ready to print</li>
+<li>A dashboard with today&#x27;s invoices, today&#x27;s revenue, revenue over seven days, expenses over seven days, net after expenses, a week-on-week comparison, and the last five documents</li>
+<li>Period reports: total invoiced, tax per category, and the count by state</li>
+<li>Permissions across seven modules with five actions each, four ready roles (manager, accountant, cashier, viewer), and an audit trail</li>
+</ul>
+</div>
+<div class="row">
+<h3>The hard part</h3>
+<p>The engine. The whole system talks to it through one interface, and behind that interface sit more than one implementation: a simulator for trying it out, and an integration path built to the authority&#x27;s specification that still needs a certificate and a key. The live link runs on the simulator, and the screen says so itself: invoices are not being sent anywhere. The program refuses to look connected when it is not. The real path stops with a clear message when the key is missing, rather than producing an invoice that looks fine and was never submitted.</p>
+</div>
+<p class="meta-label">Stack</p>
+<ul class="tech"><li>Node.js</li><li>TypeScript</li><li>Docker</li><li>Chromium</li><li>Railway</li></ul>
+<div class="gallery">
+<figure class="figure wide">
+<a class="shot" href="assets/intizam-dashboard.png" target="_blank" rel="noopener">
+<img src="assets/intizam-dashboard.png" width="1440" height="1150" alt="The dashboard: today&#x27;s invoices, today&#x27;s revenue, revenue over seven days, expenses over seven days and net after expenses, with the last five documents and a seven-day chart below.">
+</a>
+<figcaption>The dashboard: today&#x27;s invoices, today&#x27;s revenue, revenue over seven days, expenses over seven days, net after expenses, and a week-on-week comparison — every figure with its own definition beside it. Below, the last five documents with their state, and a seven-day column chart.</figcaption>
+</figure>
+<figure class="figure">
+<a class="shot" href="assets/intizam-expenses.png" target="_blank" rel="noopener">
+<img src="assets/intizam-expenses.png" width="1440" height="1150" alt="Expenses: a form with date, category, amount and description, and below it the list of expenses with category, amount, description, edit and delete.">
+</a>
+<figcaption>Expenses: date, category, amount and description above, the list below. The 2,450 on the dashboard is these three rows: rent 1,200, salaries 900, marketing 350.</figcaption>
+</figure>
+<figure class="figure">
+<a class="shot" href="assets/intizam-invoice.png" target="_blank" rel="noopener">
+<img src="assets/intizam-invoice.png" width="500" height="578" alt="A reported invoice as the engine returned it: state reported, invoice number, total, the QR code, the engine id, the invoice hash, and the Arabic PDF and credit-note actions beside it.">
+</a>
+<figcaption>A reported invoice as the engine returned it: state <span dir="ltr">reported</span>, invoice number, total, a QR code that reads on a phone, the engine id, and the invoice hash. Beside it: Arabic PDF, a print copy, and cancellation by credit note.</figcaption>
+</figure>
+</div>
+<p class="gnote">Screens are from the demo build running a simulator engine; the business, the customers and the amounts are sample data.</p>
 </div>
 </section>
 <section class="band" id="execbi-en">
@@ -630,7 +758,7 @@
     document.documentElement.dir = (l === 'ar') ? 'rtl' : 'ltr';
     document.title = (l === 'ar') ? "زياد محمد — مبرمج أنظمة" : "Ziad Mohammed — systems developer";
     var d = document.querySelector('meta[name="description"]');
-    if (d) d.setAttribute('content', (l === 'ar') ? "مبرمج أنظمة من القاهرة. أنظمة إدارة، ولوحات تحكم، وأدوات بتحوّل الشغل اليدوي لأوتوماتيك: Executive BI، VEN+، رصد، Vendoor Intelligence." : "A systems developer from Cairo. Management systems, control panels and tools that turn manual work into automatic work: Executive BI, VEN+, Rasd, Vendoor Intelligence.");
+    if (d) d.setAttribute('content', (l === 'ar') ? "مبرمج أنظمة من القاهرة. أنظمة إدارة، ولوحات تحكم، وفاتورة إلكترونية، وأدوات بتحوّل الشغل اليدوي لأوتوماتيك: انتظام، Executive BI، VEN+، رصد، Vendoor Intelligence." : "A systems developer from Cairo. Management systems, control panels, e-invoicing and tools that turn manual work into automatic work: Intizam, Executive BI, VEN+, Rasd, Vendoor Intelligence.");
     var bs = document.querySelectorAll('[data-setlang]');
     for (var i = 0; i < bs.length; i++) {
       bs[i].setAttribute('aria-pressed', bs[i].getAttribute('data-setlang') === l ? 'true' : 'false');
